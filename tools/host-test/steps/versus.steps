@@ -1,0 +1,8 @@
+b dpdown; b a; sleep 1; b a; b 2:a; b start; sleep 1.5; shot versus_menu
+b a; sleep 1; shot sumo_levels
+b a; sleep 7; shot match
+echo "2:dpright 1" >> $P; echo "dpleft 1" >> $P; sleep 1.5; echo "2:dpright 0" >> $P; echo "dpleft 0" >> $P; sleep 0.2; shot moved
+b 2:a; sleep 0.3; shot p2jump
+b start; sleep 1; shot ingame_menu
+b b; sleep 1; shot resumed
+b start; sleep 1; b dpdown; b dpdown; shot menu_nav

@@ -1,0 +1,6 @@
+sleep 1; shot menu_es
+b dpdown; b dpdown; b dpdown; b a; sleep 1.5; shot creditos
+b b; sleep 1; b dpup; b dpup; b dpup; b a; sleep 2; b a; sleep 2; shot perfil
+b a; sleep 2; shot pregame_es
+b a; sleep 6; shot juego_es
+b start; sleep 1; shot menu_partida_es

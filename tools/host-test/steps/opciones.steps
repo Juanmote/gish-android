@@ -1,0 +1,5 @@
+b dpdown; b dpdown; b a; sleep 1; shot in
+b dpdown; b dpright; shot sound_right
+b dpdown; shot on_music
+b dpleft; shot music_left
+b a; shot music_a

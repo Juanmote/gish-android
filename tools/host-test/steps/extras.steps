@@ -1,0 +1,14 @@
+b dpdown; b dpdown; b a; sleep 1.5; shot opciones
+for i in 1 2 3 4 5 6 7 8 9; do b dpdown; done; sleep 0.5; shot en_idioma
+b dpright; sleep 0.8; shot idioma_es
+b dpup; b dpup; b a; sleep 1; shot imagen
+b dpright; b dpright; b dpright; sleep 0.8; shot crt
+b dpdown; b dpright; sleep 0.8; shot crt_tele
+b dpright; b dpright; b dpright; sleep 0.8; shot crt_sepia
+b b; sleep 1; b dpup; b dpup; b a; sleep 1; shot mando
+b a; sleep 1.5; shot captura
+b y; b rb; sleep 0.5; shot captura2
+b start; sleep 1; shot mando_cambiado
+b b; sleep 1; b dpdown; b a; sleep 1; shot tactil
+b b; sleep 1; b dpdown; b dpdown; b a; sleep 1; shot trucos
+b b; sleep 1; b b; sleep 1.5; shot menu_principal

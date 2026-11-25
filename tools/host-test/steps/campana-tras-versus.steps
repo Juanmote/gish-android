@@ -1,0 +1,5 @@
+b dpdown; b a; sleep 1; b a; b 2:a; b start; sleep 1.5; b b; sleep 1; shot main
+b dpup; b a; sleep 1.5; b a; sleep 1.5; shot campaign_menu
+b a; sleep 1.5; b a; sleep 1.5; b a; sleep 6; shot ingame
+echo "2:dpright 1" >> $P; sleep 2; echo "2:dpright 0" >> $P; sleep 0.2; shot pad2_moves_p1
+echo "dpright 1" >> $P; sleep 2; echo "dpright 0" >> $P; sleep 0.2; shot pad1_moves_p1

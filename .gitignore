@@ -1,0 +1,12 @@
+# Compilación
+build-arm64/
+out/
+deps/
+*.apk
+*.idsig
+# Datos de pago del Gish original: NO se suben (tenlos en tu copia de Steam)
+datapacks/original/
+__pycache__/
+# Clave de firma: no se publica
+*.keystore
+*.jks
